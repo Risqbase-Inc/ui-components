@@ -16,6 +16,25 @@ The GOV-DS-2026-02 rev. v4.4 programme (ships with the next minor release):
 - **AAA text tier (PR-B, 2026-06-11)**: `color.text.subtle` stone-500 → stone-600 (4.8:1 → 7.6:1 on white) and `color.text.on-inverse-subtle` stone-400 → stone-300 (6.9:1 → 11.7:1 on stone-900) — every secondary-text role now clears WCAG 1.4.6 AAA (≥7:1) in **both** themes (dark overrides already cleared: 7.73 / 7.44, no adjustment needed). Direct aliases (header tagline / nav links / launch date, gauge caption) re-annotated `contrastLevel: aaa`. Rationale + audit trail: the AAA programme in the brand-mark v3 hand-off's AAA Compliance Catalogue. Visual delta: secondary text reads slightly darker in light theme — deliberate, no structural change.
 - **Brand mark v3 (rev. A1 v1.1, 2026-06-11 — surface-relative)**: frozen Geist-Bold outline assets replace the drifted Helvetica-`<text>` mark — `public/icon.svg` (card), `public/mark.svg` (bare `currentColor`), optional inverse favicon; exported as `@risqbase-inc/ui-components/assets/*`. New semantic tokens `color.brand.mark` (indigo-700 light / indigo-300 dark — **deliberately diverges from `color.action.primary`**, which is unchanged) and `color.brand.mark-on-inverse` (the per-theme mirror for inverse surfaces). `color.header.logo` / `color.footer.logo` re-pointed to the brand chain; Header and Footer inline the frozen mark glyph; Footer raw classes (`bg-stone-900`/`text-gray-400`/`text-indigo-400`/`border-gray-800`) rewired to `color.footer.*` tokens with AAA meta/link bumps (stone-400 → stone-300 on the inverse surface, ≥7:1 in both themes). The WCAG 1.4.6/1.4.9 logotype exemption remains documented belt-and-braces only — all brand pairs clear AAA outright.
 
+## [2.2.0](https://github.com/Risqbase-Inc/ui-components/compare/v2.1.4...v2.2.0) (2026-06-19)
+
+
+### Features
+
+* **brand:** brand-mark v3 — replace drifted icon, ship mark assets, A1 header tint ([3e12cd0](https://github.com/Risqbase-Inc/ui-components/commit/3e12cd03a78d2d39bd0bc0084853f116bc4434bc))
+* **brand:** central migration PR-A — brand-mark tokens, Footer/Header rewire, R15 guard ([e9e7855](https://github.com/Risqbase-Inc/ui-components/commit/e9e785512567ccae085872ba953b48242a077bf6))
+* Design System v4.4 — agent surface, DTCG 2025.10, full dark theme, MotionProvider, 7/7 chart taxonomy (GOV-DS-2026-02 rev. v4.4) ([#84](https://github.com/Risqbase-Inc/ui-components/issues/84)) ([5872b05](https://github.com/Risqbase-Inc/ui-components/commit/5872b05be3bdfae69d9af21070dfe51e2e67ba61))
+
+
+### Bug Fixes
+
+* **tokens:** central migration PR-B — AAA text tier, stone upgrade ([41b15bf](https://github.com/Risqbase-Inc/ui-components/commit/41b15bf682175cf17bcf7e715688c08a961f70bb))
+
+
+### Documentation
+
+* **brand:** align records with A1 spec v1.1 — deviations ratified as spec ([02f725f](https://github.com/Risqbase-Inc/ui-components/commit/02f725f6247e98299c4aeaf586cee394075f4054))
+
 ## [2.1.4](https://github.com/Risqbase-Inc/ui-components/compare/v2.1.3...v2.1.4) (2026-05-31)
 
 
