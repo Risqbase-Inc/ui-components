@@ -1,6 +1,6 @@
 {
   "spec": "v4.4",
-  "package": "2.1.4",
+  "package": "2.2.0",
   "name": "@risqbase-inc/ui-components",
   "docsSite": "https://design.risqbase.com",
   "components": [
@@ -9647,5 +9647,5 @@
       }
     ]
   },
-  "sourceHash": "281990c815e72d47"
+  "sourceHash": "d42cafbbb9aa5905"
 }
